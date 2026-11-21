@@ -31,6 +31,8 @@ theme:
       toggle:
         icon: material/lightbulb-outline
         name: Switch to light mode
+  # System fonts only: Google Fonts is blocked in China
+  font: false
   logo: img/YUMI_LOGO.svg
   favicon: img/favicon.ico
   icon:
