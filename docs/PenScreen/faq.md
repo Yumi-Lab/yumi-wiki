@@ -11,7 +11,7 @@ computer whose port cannot supply enough power. See [Power](connecting.md#power)
 The USB-C to USB-C cable from the box: image, touch and power in one cable. See [Connecting the screen](connecting.md).
 
 **Why is there no pressure on my Mac?**
-macOS has no touch screen support: it sees the screen as a simple mouse. [Yumi Desktop](yumi-desktop.md) adds the pen and pressure.
+macOS has no native touch screen support: without a driver, it sees the screen as a simple mouse. [Yumi Desktop](yumi-desktop.md) adds the pen and pressure.
 
 **Does it work with Windows?**
 Yes: basic touch and pen work natively. Yumi Desktop for Windows is coming soon.

@@ -23,7 +23,7 @@ Two ports matter for a first connection:
 4. Open [Yumi Desktop](yumi-desktop.md) for the pen and pressure.
 
 !!! note "Without Yumi Desktop"
-    macOS has no touch screen support: on its own, the screen acts as a simple mouse, without pressure.
+    macOS has no native touch screen support: without a driver, the screen acts as a simple mouse, without pressure.
     Yumi Desktop switches it to pen mode.
 
 ## Windows

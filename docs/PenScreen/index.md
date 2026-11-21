@@ -16,7 +16,7 @@ Drive and manage your AI agents by touch in the Mi by Yumi app. AI credits are m
 Build applications, mobile apps included, with Yumi Code and your AI agents.
 
 **Yumi Desktop turns it into a pen display on a Mac.**
-macOS has no touch screen support: plugged in on its own, the screen acts as a simple mouse, without pressure.
+macOS has no native touch screen support: without a driver, the screen acts as a simple mouse, without pressure.
 With [Yumi Desktop](yumi-desktop.md) you get:
 
 - the pointer placed under the pen or the finger;
