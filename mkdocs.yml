@@ -204,6 +204,14 @@ nav:
       - 3d_pen/index.md
   - "7. YUMI PenScreen":
       - PenScreen/index.md
+      - "7.1 Technical Specifications": PenScreen/specifications.md
+      - "7.2 In the Box & Accessories": PenScreen/in-the-box.md
+      - "7.3 Connecting the Screen": PenScreen/connecting.md
+      - "7.4 Stylus": PenScreen/stylus.md
+      - "7.5 Yumi Desktop": PenScreen/yumi-desktop.md
+      - "7.6 Firmware Updates": PenScreen/firmware-updates.md
+      - "7.7 Troubleshooting": PenScreen/troubleshooting.md
+      - "7.8 FAQ": PenScreen/faq.md
   - "8. YUMI Klipper SMART PAD":
     - "8.1 Introduction & Specification": KlipperSmartPad/SmartPad_specifications.md
     - "8.2 How to connect via SSH on Windows, Mac, and Linux": KlipperSmartPad/SmartPad_connect_ssh.md
