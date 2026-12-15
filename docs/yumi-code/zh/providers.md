@@ -30,4 +30,4 @@ yumi-code --model <provider>:<model>
 
 ## 4. 顾问
 
-即将推出：任何可访问的模型都可以作为会话的顾问。
+任何服务商的任何可访问模型都可以作为会话的顾问。顾问功能为实验性：用 `CLAUDE_CODE_ENABLE_EXPERIMENTAL_ADVISOR_TOOL=1` 开启，然后用 `/advisor` 命令选择其模型。

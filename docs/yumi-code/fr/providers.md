@@ -35,4 +35,6 @@ yumi-code --model <provider>:<model>
 
 ## 4. Conseiller
 
-Bientôt : tout modèle joignable pourra servir de conseiller à votre session.
+Tout modèle joignable, chez n'importe quel fournisseur, peut servir de conseiller à votre session. Le conseiller est
+expérimental : activez-le avec `CLAUDE_CODE_ENABLE_EXPERIMENTAL_ADVISOR_TOOL=1`, puis choisissez son modèle avec la
+commande `/advisor`.

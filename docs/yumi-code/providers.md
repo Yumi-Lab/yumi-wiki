@@ -34,4 +34,6 @@ yumi-code --model <provider>:<model>
 
 ## 4. Advisor
 
-Coming soon: any model you can reach can serve as the advisor of your session.
+Any model you can reach, on any provider, can serve as the advisor of your session. The advisor is experimental:
+switch it on with `CLAUDE_CODE_ENABLE_EXPERIMENTAL_ADVISOR_TOOL=1`, then choose its model with the `/advisor`
+command.

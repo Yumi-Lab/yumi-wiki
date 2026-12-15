@@ -25,7 +25,7 @@ mène une tâche avec vous, sur le modèle de votre choix.
 |---|---|
 | Abonnement Claude (Pro, Max), par une passerelle locale | Bientôt |
 | Abonnement ChatGPT | Bientôt |
-| Conseiller : tout modèle joignable comme conseiller | Bientôt |
+| Conseiller : tout modèle joignable comme conseiller | Expérimental : [Ajouter un modèle](providers.md#4-conseiller) |
 | Interface web et application de bureau | Bientôt |
 | Mises à jour automatiques | Bientôt |
 

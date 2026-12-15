@@ -25,7 +25,7 @@ a task with you, on the model you choose.
 |---|---|
 | Claude subscription (Pro, Max), through a local gateway | Coming soon |
 | ChatGPT subscription | Coming soon |
-| Advisor: any model you can reach as the advisor | Coming soon |
+| Advisor: any model you can reach as the advisor | Experimental: [Add a model](providers.md#4-advisor) |
 | Web interface and desktop application | Coming soon |
 | Automatic updates | Coming soon |
 
