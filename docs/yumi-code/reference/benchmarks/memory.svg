@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="306" viewBox="0 0 760 306" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="12" role="img" aria-label="Memory: peak footprint (private memory)">
+<style>text{fill:#111}.muted{fill:#555}.bar-ref{fill:#9a9a9a}.bar-yumi{fill:#222}line{stroke:#111}@media (prefers-color-scheme: dark){text{fill:#eee}.muted{fill:#aaa}.bar-ref{fill:#777}.bar-yumi{fill:#ddd}line{stroke:#eee}}</style>
+<text x="0" y="18" font-size="14" font-weight="600">Memory: peak footprint (private memory)</text>
+<text x="0" y="34" class="muted">median, whisker = p10-p90, in MiB; grey = reference 2.1.347, dark = yumi-code</text>
+<text x="0" y="59">-p, 1 turn</text>
+<rect class="bar-ref" x="250" y="48" width="283.5" height="14"/>
+<line x1="530.8" x2="540.7" y1="55.0" y2="55.0" stroke-width="1"/>
+<text x="242" y="59" text-anchor="end" class="muted">reference</text>
+<text x="546.7" y="59">49.1</text>
+<rect class="bar-yumi" x="250" y="70" width="173.7" height="14"/>
+<line x1="417.8" x2="428.5" y1="77.0" y2="77.0" stroke-width="1"/>
+<text x="242" y="81" text-anchor="end" class="muted">yumi-code</text>
+<text x="434.5" y="81">30.1</text>
+<text x="0" y="117">-p, 5 tool calls</text>
+<rect class="bar-ref" x="250" y="106" width="309.3" height="14"/>
+<line x1="551.5" x2="564.3" y1="113.0" y2="113.0" stroke-width="1"/>
+<text x="242" y="117" text-anchor="end" class="muted">reference</text>
+<text x="570.3" y="117">53.6</text>
+<rect class="bar-yumi" x="250" y="128" width="191.8" height="14"/>
+<line x1="437.2" x2="444.3" y1="135.0" y2="135.0" stroke-width="1"/>
+<text x="242" y="139" text-anchor="end" class="muted">yumi-code</text>
+<text x="450.3" y="139">33.3</text>
+<text x="0" y="175">-p, 5 sub-agents</text>
+<rect class="bar-ref" x="250" y="164" width="325.0" height="14"/>
+<line x1="572.7" x2="589.9" y1="171.0" y2="171.0" stroke-width="1"/>
+<text x="242" y="175" text-anchor="end" class="muted">reference</text>
+<text x="595.9" y="175">56.3</text>
+<rect class="bar-yumi" x="250" y="186" width="198.3" height="14"/>
+<line x1="445.9" x2="451.1" y1="193.0" y2="193.0" stroke-width="1"/>
+<text x="242" y="197" text-anchor="end" class="muted">yumi-code</text>
+<text x="457.1" y="197">34.4</text>
+<text x="0" y="233">Interactive, idle after 20 turns</text>
+<rect class="bar-ref" x="250" y="222" width="338.9" height="14"/>
+<line x1="581.8" x2="593.7" y1="229.0" y2="229.0" stroke-width="1"/>
+<text x="242" y="233" text-anchor="end" class="muted">reference</text>
+<text x="599.7" y="233">58.8</text>
+<rect class="bar-yumi" x="250" y="244" width="414.7" height="14"/>
+<line x1="658.8" x2="670.0" y1="251.0" y2="251.0" stroke-width="1"/>
+<text x="242" y="255" text-anchor="end" class="muted">yumi-code</text>
+<text x="676.0" y="255">71.9</text>
+</svg>

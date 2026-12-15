@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="248" viewBox="0 0 760 248" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="12" role="img" aria-label="Parallel -p sessions: summed peak footprint">
+<style>text{fill:#111}.muted{fill:#555}.bar-ref{fill:#9a9a9a}.bar-yumi{fill:#222}line{stroke:#111}@media (prefers-color-scheme: dark){text{fill:#eee}.muted{fill:#aaa}.bar-ref{fill:#777}.bar-yumi{fill:#ddd}line{stroke:#eee}}</style>
+<text x="0" y="18" font-size="14" font-weight="600">Parallel -p sessions: summed peak footprint</text>
+<text x="0" y="34" class="muted">median, whisker = p10-p90, in MiB; grey = reference 2.1.347, dark = yumi-code</text>
+<text x="0" y="59">5 sessions</text>
+<rect class="bar-ref" x="250" y="48" width="106.5" height="14"/>
+<line x1="356.0" x2="357.5" y1="55.0" y2="55.0" stroke-width="1"/>
+<text x="242" y="59" text-anchor="end" class="muted">reference</text>
+<text x="363.5" y="59">267</text>
+<rect class="bar-yumi" x="250" y="70" width="66.2" height="14"/>
+<line x1="315.4" x2="317.2" y1="77.0" y2="77.0" stroke-width="1"/>
+<text x="242" y="81" text-anchor="end" class="muted">yumi-code</text>
+<text x="323.2" y="81">166</text>
+<text x="0" y="117">10 sessions</text>
+<rect class="bar-ref" x="250" y="106" width="209.8" height="14"/>
+<line x1="458.2" x2="460.5" y1="113.0" y2="113.0" stroke-width="1"/>
+<text x="242" y="117" text-anchor="end" class="muted">reference</text>
+<text x="466.5" y="117">527</text>
+<rect class="bar-yumi" x="250" y="128" width="133.8" height="14"/>
+<line x1="381.4" x2="385.0" y1="135.0" y2="135.0" stroke-width="1"/>
+<text x="242" y="139" text-anchor="end" class="muted">yumi-code</text>
+<text x="391.0" y="139">336</text>
+<text x="0" y="175">20 sessions</text>
+<rect class="bar-ref" x="250" y="164" width="416.8" height="14"/>
+<line x1="659.2" x2="670.0" y1="171.0" y2="171.0" stroke-width="1"/>
+<text x="242" y="175" text-anchor="end" class="muted">reference</text>
+<text x="676.0" y="175">1046</text>
+<rect class="bar-yumi" x="250" y="186" width="273.9" height="14"/>
+<line x1="519.6" x2="528.9" y1="193.0" y2="193.0" stroke-width="1"/>
+<text x="242" y="197" text-anchor="end" class="muted">yumi-code</text>
+<text x="534.9" y="197">688</text>
+</svg>
