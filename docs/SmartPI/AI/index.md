@@ -22,7 +22,7 @@ The Smart Pi One and Smart Pad are 32-bit ARM (Allwinner H3 / armv7l) single-boa
 
 </div>
 
-**Yumi Code CLI** is our own agent, written in Go for these boards — announced here when it ships. The six above are available today.
+**Yumi Code CLI** is our own agent, written in Go and light enough for these boards: see [yumi-code](../../yumi-code/index.md). The six above are available today.
 
 ## 2. At a glance
 

@@ -10,6 +10,11 @@ repo_name: Yumi-Lab/yumi-wiki
 exclude_docs: |
   _snippets/**
 
+# Translations of a section, reached from the language line at the top of each of its pages
+not_in_nav: |
+  /yumi-code/fr/
+  /yumi-code/zh/
+
 hooks:
   - hooks/copy_markdown.py
 
@@ -237,4 +242,15 @@ nav:
       - "8.14.5 Klipper Prusa Mk3 installation": PRINTERS/PRUSA_MK3.md
   - "9. YUMI STL":
     - "9.1 YUMI STL - 3D Printable Accessories and Parts": Yumi_stl/Printable_Accessories_and_Parts.md
-
+  - "10. yumi-code":
+      - yumi-code/index.md
+      - "10.1 Installation": yumi-code/install.md
+      - "10.2 Add a Model": yumi-code/providers.md
+      - "10.3 Compatibility": yumi-code/compatibility.md
+      - "10.4 Feature Comparison": yumi-code/reference/features.md
+      - "10.5 Performance Benchmarks": yumi-code/reference/benchmarks.md
+      - "10.6 Usage Reference": yumi-code/reference/usage.md
+      - "10.7 Licence and Commercial Use": yumi-code/licence.md
+      - "10.8 Licence Text": yumi-code/reference/license.md
+      - "10.9 Yumi Unlimited Agent": yumi-code/unlimited-agent.md
+      - "10.10 FAQ": yumi-code/faq.md
