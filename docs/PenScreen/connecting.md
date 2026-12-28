@@ -1,18 +1,29 @@
 # Connecting the screen
 
-<!-- PHOTO MISSING: img/penscreen-ports.jpg, side view with every port labelled (full-featured USB-C,
-     power-only USB-C, HDMI, USB-A, audio jack, buttons). Then add:
-     ![PenScreen ports](img/penscreen-ports.jpg){ width="600" } -->
+## Ports
 
-The full list of ports is in the [specifications](specifications.md#connectivity-and-power).
-Two ports matter for a first connection:
+The sides are named as you see them when the screen faces you. Each list goes from top to bottom.
 
-- the **full-featured USB-C** port: image, touch and power in one cable;
-- the **power-only USB-C** port: for a charger, when the computer cannot power the screen.
+<div class="grid" markdown>
 
-!!! warning "Port list being checked"
-    The port list comes from the panel maker and is being checked on the production units.
-    This page will be updated with the exact port names.
+![Left side of the PenScreen with every port named](img/penscreen-ports-left.png){ width="380" }
+
+![Right side of the PenScreen with every port and button named](img/penscreen-ports-right.png){ width="380" }
+
+</div>
+
+| Side | Port or button | Use |
+|---|---|---|
+| Left | 3.5 mm audio | Headphones or speakers |
+| Left | USB-C, power only | A charger, when the computer cannot power the screen, or with HDMI |
+| Left | Small light | Its meaning is to be confirmed |
+| Left | **USB-C, full-featured** | Image, touch and power in one cable. **Use this port first** |
+| Left | HDMI, standard size | Image from an HDMI source |
+| Right | Volume and brightness | Two-way button |
+| Right | Small button | Its function is to be confirmed |
+| Right | USB-A | A keyboard or a mouse |
+
+*3D views from manufacturer data, to be confirmed on a production unit.*
 
 ## Mac
 
