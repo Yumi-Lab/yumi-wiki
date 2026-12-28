@@ -28,8 +28,8 @@ Two ports matter for a first connection:
 
 ## Windows
 
-Connect the USB-C to USB-C cable the same way as on a Mac. Basic touch and pen work natively, without any app.
-Yumi Desktop for Windows is coming soon.
+Connect the USB-C to USB-C cable the same way as on a Mac. Basic touch and pen are native (Windows Ink).
+We have not tested them yet. Yumi Desktop for Windows is coming, no date yet.
 
 ## HDMI source
 
@@ -45,7 +45,7 @@ Use HDMI for a computer or device without a USB-C port that outputs video.
 
 ## Power
 
-- The screen takes 5 V over USB-C (rating in the [specifications](specifications.md#connectivity-and-power)).
+- The screen takes 5 V 3 A (15 W) over USB-C.
 - With one cable on the full-featured USB-C port, the computer powers the screen.
 - If the computer's port cannot supply enough power, connect a USB-C charger to the **power-only** USB-C port.
-- The charger is sold separately, with an EU, UK or US plug.
+- The charger is not included. Use a 5 V 3 A USB-C charger.

@@ -2,11 +2,23 @@
 
 ## The stylus
 
-The PenScreen uses an **active capacitive stylus**, the same family of technology as the pens of modern tablets.
-Finger and stylus work on the same capacitive surface.
+![YUMI active pen on the PenScreen](img/penscreen-active-pen.jpg){ width="500" }
 
-The stylus is **not included** in the base kit: it is sold as an option.
-Pressure and tilt figures are in the [specifications](specifications.md#touch-and-pen).
+The PenScreen uses an **active capacitive stylus**, also called the active pen.
+Finger and stylus work on the same surface.
+
+| Item | Value |
+|---|---|
+| Pressure | 4096 levels |
+| Tilt | Yes |
+| Touch with your fingers | 10 points |
+
+The stylus is **not included** with the display alone. There are two ways to get it:
+
+- the **Display + active pen + free carrying case** bundle;
+- the **Active pen only** option, for a PenScreen you already own.
+
+See [In the box and accessories](in-the-box.md#choose-your-bundle).
 
 <!-- TO COMPLETE: stylus buttons, battery type or charging, tip replacement. -->
 
@@ -18,7 +30,8 @@ Drawing with pressure needs **pen mode**.
 | System | Pen mode |
 |---|---|
 | macOS | Set by [Yumi Desktop](yumi-desktop.md). Without it, the screen stays a simple mouse |
-| Windows | Basic touch and pen work natively. Yumi Desktop for Windows is coming soon |
+| Windows | Basic touch and pen are native (Windows Ink), not tested by us yet. Yumi Desktop for Windows is coming, no date yet |
+| Linux, Android | Basic touch, not tested yet |
 
 ## First test
 

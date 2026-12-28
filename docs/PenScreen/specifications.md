@@ -1,6 +1,6 @@
 # Technical specifications
 
-Values marked **(tbc)** are panel maker figures, being checked on the production units.
+Values marked **(tbc)** are manufacturer data, to be confirmed on a production unit.
 Values marked **TBD** are still being measured.
 
 ## Display
@@ -8,11 +8,12 @@ Values marked **TBD** are still being measured.
 | Item | Value |
 |---|---|
 | Product name | YUMI PenScreen |
+| Reference | YPS-156 |
 | Model (rear label) | SF15T (PEN) |
-| Screen size | 15.6 inches |
+| Screen size | 15.6 inches (39.6 cm) |
 | Resolution | 1920 × 1080 (Full HD), 16:9 |
 | Colour gamut | 72 % NTSC |
-| Panel type | IPS, fully laminated, anti-glare (tbc) |
+| Panel type | IPS, laminated (tbc) |
 | Brightness | 400 nits (tbc) |
 | Contrast ratio | 1200:1 (tbc) |
 | Response time | 3 ms (tbc) |
@@ -25,11 +26,11 @@ Values marked **TBD** are still being measured.
 
 | Item | Value |
 |---|---|
-| Touch | Capacitive, 10 points (tbc) |
-| Pen | Active capacitive stylus, sold separately |
+| Touch | Capacitive, 10-point multi-touch |
+| Pen | Active capacitive stylus, in the pen bundle or sold separately |
 | Surface | One capacitive surface for finger and stylus |
 | Pressure levels | 4096 |
-| Tilt | Reported by the digitizer |
+| Tilt | Yes |
 | Palm rejection | TBD |
 | Pen buttons, battery and charging | TBD |
 
@@ -42,18 +43,18 @@ Values marked **TBD** are still being measured.
 | HDMI | 1 × standard HDMI input |
 | USB-A | 1 × for a keyboard or mouse (tbc) |
 | Audio | 3.5 mm jack and built-in speakers (tbc) |
-| Buttons | Power, volume and brightness (tbc) |
-| Power input | 5 V ⎓ 3 A (15 W) over USB-C |
+| Buttons | Volume and brightness, plus one more button (tbc) |
+| Power input | 5 V 3 A (15 W) over USB-C |
 | Battery | None (tbc) |
-| Charger | Not included, sold separately (EU, UK or US plug) |
+| Charger | Not included. Use a 5 V 3 A USB-C charger |
 
 ## Compatibility
 
 | System | Status |
 |---|---|
 | macOS (USB-C with video output) | Supported. Pen and pressure through [Yumi Desktop](yumi-desktop.md) |
-| Windows | Basic touch and pen natively. Yumi Desktop for Windows coming soon |
-| Other systems | Basic touch (tbc) |
+| Windows | Basic touch and pen are native (Windows Ink), not tested by us yet. Yumi Desktop for Windows is coming, no date yet |
+| Linux, Android (USB-C with video output) | Basic touch, not tested yet |
 
 ## Physical
 
@@ -61,7 +62,7 @@ Values marked **TBD** are still being measured.
 |---|---|
 | Dimensions | 357 × 214 mm (tbc) |
 | Active display area | 344 × 193 mm (tbc) |
-| Thickness | 4 mm at the panel, 12 mm at the port block (tbc) |
+| Thickness | 4 to 12 mm: thinnest at the panel edge, thickest at the port block (tbc) |
 | Weight | 860 g, screen only (tbc) |
 | Stand | Built-in folding kickstand (tbc) |
 

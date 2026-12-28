@@ -22,11 +22,11 @@ On a Mac, the screen must appear as `YUMi-SF15TPEN` in **System Settings > Displ
 
 ## No logo, screen stays black
 
-- The screen gets no power. Try another cable or port, or connect a USB-C charger to the other USB-C port.
+- The screen gets no power. Try another cable or port, or connect a 5 V 3 A USB-C charger to the power-only USB-C port.
 
 ## The screen turns off or restarts
 
-- The computer's port may not supply enough power. Connect a USB-C charger to the other USB-C port.
+- The computer's port may not supply enough power. Connect a 5 V 3 A USB-C charger to the power-only USB-C port.
 
 ## Image but no touch
 

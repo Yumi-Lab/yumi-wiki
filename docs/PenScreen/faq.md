@@ -1,11 +1,21 @@
 # FAQ
 
 **Is the stylus included?**
-No. The stylus is an optional accessory. See [In the box and accessories](in-the-box.md).
+Not with the display alone. It comes with the **Display + active pen + free carrying case** bundle, or on its own.
+See [In the box and accessories](in-the-box.md#choose-your-bundle).
+
+**Is a case included?**
+The carrying case comes with the **Display + active pen + free carrying case** bundle only.
+
+**How many pressure levels does the stylus have?**
+4096, with tilt. Your fingers have 10-point multi-touch. See [Stylus](stylus.md).
+
+**What are the size and weight?**
+357 × 214 mm, 4 to 12 mm thick, 860 g. This is manufacturer data, to be confirmed on a production unit.
 
 **Do I need a charger?**
 Not when the computer's USB-C port powers the screen. You need one for an HDMI source without USB power, or a
-computer whose port cannot supply enough power. See [Power](connecting.md#power).
+computer whose port cannot supply enough power. Use a 5 V 3 A USB-C charger: it is not included. See [Power](connecting.md#power).
 
 **Which cable should I use?**
 The USB-C to USB-C cable from the box: image, touch and power in one cable. See [Connecting the screen](connecting.md).
@@ -14,8 +24,11 @@ The USB-C to USB-C cable from the box: image, touch and power in one cable. See 
 macOS has no native touch screen support: without a driver, it sees the screen as a simple mouse. [Yumi Desktop](yumi-desktop.md) adds the pen and pressure.
 
 **Does it work with Windows?**
-Yes: basic touch and pen work natively. Yumi Desktop for Windows is coming soon.
+Basic touch and pen are native, with Windows Ink. We have not tested it yet. Yumi Desktop for Windows is coming, no date yet.
 See [Compatibility](specifications.md#compatibility).
+
+**Does it work with Linux or Android?**
+Basic touch should work over a USB-C port with video output. We have not tested it yet.
 
 **What name does my computer show for the screen?**
 `YUMi-SF15TPEN`.

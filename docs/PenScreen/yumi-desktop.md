@@ -7,7 +7,7 @@ It recognises the screen by its display name `YUMi-SF15TPEN`.
 | System | Status |
 |---|---|
 | macOS | Available |
-| Windows | Coming soon. Basic touch and pen already work natively |
+| Windows | Coming, no date yet. Basic touch and pen are native (Windows Ink), not tested by us yet |
 
 ## Install on a Mac
 
